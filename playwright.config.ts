@@ -96,7 +96,7 @@ export default defineConfig({
     // },
     {
 
-       name: 'Google Chrome',
+       name: 'chromium',
     use: {
       ...devices['Desktop Chrome'],
       channel: 'chrome',

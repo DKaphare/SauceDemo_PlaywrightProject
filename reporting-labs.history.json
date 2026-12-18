@@ -1,35 +1,5 @@
 [
  {
-  "time": 1797318481958,
-  "duration": 5277.825,
-  "passed": 1,
-  "failed": 0,
-  "flaky": 0,
-  "skipped": 0,
-  "total": 1,
-  "tests": {
-   "Google Chrome::tests/Playwright_interview_questions.spec.ts/Basic.spec.ts::Context Practice": [
-    "p",
-    2201
-   ]
-  }
- },
- {
-  "time": 1797318530348,
-  "duration": 3950.2219999999998,
-  "passed": 1,
-  "failed": 0,
-  "flaky": 0,
-  "skipped": 0,
-  "total": 1,
-  "tests": {
-   "Google Chrome::tests/Playwright_interview_questions.spec.ts/Basic.spec.ts::Context Practice": [
-    "p",
-    1899
-   ]
-  }
- },
- {
   "time": 1797318758800,
   "duration": 4027.783,
   "passed": 1,
@@ -440,6 +410,60 @@
    "Google Chrome::tests/SauceDemo_Project/ProductInfo.spec.ts::Login To Checkout Flow › Checkout Flow": [
     "f",
     18434
+   ]
+  }
+ },
+ {
+  "time": 1797592260063,
+  "duration": 83871.368,
+  "passed": 10,
+  "failed": 2,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 12,
+  "tests": {
+   "chromium::tests/example.spec.ts::@smoke has title": [
+    "p",
+    22384
+   ],
+   "chromium::tests/example.spec.ts::@smoke get started link": [
+    "p",
+    22559
+   ],
+   "chromium::tests/LoginPageTest.spec.ts::@smoke Login Functionality": [
+    "p",
+    22367
+   ],
+   "chromium::tests/ProductInfo.spec.ts::Login To Checkout Flow › @smoke Product All Info": [
+    "p",
+    22463
+   ],
+   "chromium::tests/ProductInfo.spec.ts::Login To Checkout Flow › @smoke Checkout Flow": [
+    "f",
+    24585
+   ],
+   "chromium::tests/PWQuestions.spec.ts::@smoke Hit URL": [
+    "p",
+    22247
+   ]
+  }
+ },
+ {
+  "time": 1797592582467,
+  "duration": 19289.938000000002,
+  "passed": 4,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 4,
+  "tests": {
+   "chromium::tests/ProductInfo.spec.ts::Login To Checkout Flow › @smoke Product All Info": [
+    "p",
+    11558
+   ],
+   "chromium::tests/ProductInfo.spec.ts::Login To Checkout Flow › @smoke Checkout Flow": [
+    "p",
+    11929
    ]
   }
  }

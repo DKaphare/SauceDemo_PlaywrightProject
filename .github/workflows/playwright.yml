@@ -192,7 +192,7 @@ jobs:
       - name: Checkout QA repo
         uses: actions/checkout@v4
         with:
-          repository: DKaphare/PW_FrameWork2026
+          repository: DKaphare/SauceDemo_PlaywrightProject
 
       - name: Setup Node.js
         uses: actions/setup-node@v4

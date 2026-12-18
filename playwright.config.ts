@@ -52,7 +52,8 @@ export default defineConfig({
 
     /* Collect trace when retrying the failed test. See https://playwright.dev/docs/trace-viewer */
     // headless:!process.env.CI ? true:false,
-     headless: !!process.env.CI,
+   baseURL: process.env.BASE_URL,
+    headless:!process.env.CI ? false:true,
     trace: 'on-first-retry',
    
     actionTimeout: 15000,
@@ -101,13 +102,13 @@ export default defineConfig({
     use: {
       ...devices['Desktop Chrome'],
       channel: 'chrome',
-      headless: false,
+      // headless: false,
 
-      launchOptions: {
-        // args: ['--start-maximized'],
-        args: ['--start-fullscreen'],
+      // launchOptions: {
+      //   // args: ['--start-maximized'],
+      //   args: ['--start-fullscreen'],
 
-      },
+      // },
     },
       // name: 'Google Chrome',
       // use: { ...devices['Desktop Chrome'], channel: 'chrome' },

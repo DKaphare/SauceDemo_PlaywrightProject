@@ -85,7 +85,7 @@ jobs:
       - name: Checkout QA repo
         uses: actions/checkout@v4
         with:
-          repository: DKaphare/PW_FrameWork2026
+          repository: DKaphare/SauceDemo_PlaywrightProject
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
@@ -295,7 +295,7 @@ jobs:
       - name: Checkout QA repo
         uses: actions/checkout@v4
         with:
-          repository: DKaphare/PW_FrameWork2026
+          repository: DKaphare/SauceDemo_PlaywrightProject
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
@@ -399,7 +399,7 @@ jobs:
       - name: Checkout QA repo
         uses: actions/checkout@v4
         with:
-          repository: DKaphare/PW_FrameWork2026
+          repository: DKaphare/SauceDemo_PlaywrightProject
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
@@ -511,7 +511,8 @@ jobs:
           echo "prod=$(get_emoji $PROD)" >> $GITHUB_OUTPUT
 
           # Check only the stages that actually ran (not skipped)
-          FAILED=false
+          FAILED=falsePW_FrameWork2026/runs/${{ github.run_id }}"
+          echo "report_url=${REPORT_BASE}" >> $GITH
           for result in "$BUILD" "$DEV" "$QA" "$STAGE" "$PROD"; do
             if [ "$result" != "success" ] && [ "$result" != "skipped" ]; then
               FAILED=true
@@ -524,8 +525,7 @@ jobs:
             echo "overall=✅ ALL PASSED" >> $GITHUB_OUTPUT
           fi
 
-          REPORT_BASE="https://dkaphare.github.io/PW_FrameWork2026/runs/${{ github.run_id }}"
-          echo "report_url=${REPORT_BASE}" >> $GITHUB_OUTPUT
+          REPORT_BASE="https://dkaphare.github.io/UB_OUTPUT
 
       - name: Download All Reports 
         uses: actions/download-artifact@v4

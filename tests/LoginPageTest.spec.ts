@@ -1,6 +1,6 @@
 // import {test} from "@playwright/test";
-import { LoginPage } from "../../src/pages/pages/LoginPage";
-import {test,expect} from "../../src/pages/Fixtures/pageFixtures";
+import { LoginPage } from "../src/pages/pages/LoginPage";
+import {test} from "../src/pages/Fixtures/pageFixtures";
 
 
 // let LP :LoginPage;

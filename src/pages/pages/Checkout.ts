@@ -23,7 +23,7 @@ private readonly checkoutButton:Locator;
         this.checkoutInfoL=page.locator('.summary_info div');
         this.checkoutMetaDataMap= new Map<string,string| number>;
         this.checkoutBtnLink=page.locator('.shopping_cart_link');
-        this.checkoutButton=page.getByRole('button', { name: 'Checkout1' });
+        this.checkoutButton=page.getByRole('button', { name: 'Checkout' });
     }
 
 

@@ -1,6 +1,6 @@
 # ═══════════════════════════════════════════════════════════════
-# FILE: .github/workflows/master-pipeline.yml
-# REPO: DKaphare/PW_FrameWork2026
+# FILE: .github/workflows/playwright.yml
+# REPO: DKaphare/SauceDemo_PlaywrightProject
 # DEV REPO: jglick/simple-maven-project-with-tests
 # ═══════════════════════════════════════════════════════════════
 # "Run up to environment" — the dropdown controls how far the

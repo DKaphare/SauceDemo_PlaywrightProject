@@ -3,7 +3,7 @@ import { LoginPage } from "../src/pages/pages/LoginPage";
 import {test} from "../src/pages/Fixtures/pageFixtures";
 
 test.describe('Login To Checkout Flow',async()=>{
-test('Product All Info',async({PP,LP})=>{
+test('@smoke Product All Info',async({PP,LP})=>{
 
     await LP.gotoLoginPage(process.env.U!,process.env.P!);
     
@@ -11,7 +11,7 @@ test('Product All Info',async({PP,LP})=>{
     await PP.productMetData();
 })
 
-test('Checkout Flow',async({LP,PP,CP})=>{
+test('@smoke Checkout Flow',async({LP,PP,CP})=>{
   
       await LP.gotoLoginPage(process.env.U!,process.env.P!);
     

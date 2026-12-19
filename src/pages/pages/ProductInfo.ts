@@ -17,7 +17,8 @@ export class ProductInfo extends BasePage{
     }
 
     async ProductInformation(Text:String){
-        await this.ProductTitle.click();
+    await this.ProductTitle.waitFor({state:'attached'});
+    await this.ProductTitle.click();
       let ProudctTiteText=  await this.ProductTitle.innerText();
       expect(ProudctTiteText).toBe(Text);
     }
